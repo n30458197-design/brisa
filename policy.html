@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — Brisa</title>
+  <meta name="description" content="Política de Privacidad oficial del navegador web Brisa para Android.">
+  <style>
+    :root {
+      --bg: #f5f8fa;
+      --surface: #ffffff;
+      --surface-soft: #e7eff4;
+      --text: #0f1d28;
+      --muted: #4d606e;
+      --primary: #0d6e7a;
+      --primary-deep: #08495b;
+      --primary-soft: #cdecef;
+      --border: #c9d6df;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c141b;
+        --surface: #121c25;
+        --surface-soft: #1c2935;
+        --text: #e6eff5;
+        --muted: #9fb2c0;
+        --primary: #5ad0db;
+        --primary-deep: #0d4f5c;
+        --primary-soft: #13363f;
+        --border: #2f404e;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #08495b 0%, #0d6e7a 60%, #1d8a96 100%);
+      color: #ffffff;
+      padding: 48px 20px 44px;
+    }
+
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1rem;
+    }
+
+    main {
+      max-width: 820px;
+      margin: -22px auto 56px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 8px 28px rgba(8, 73, 91, 0.08);
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      background: var(--surface-soft);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 28px;
+      font-size: 0.92rem;
+    }
+
+    .meta strong {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    section {
+      margin-bottom: 26px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      color: var(--primary);
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .highlight {
+      background: var(--primary-soft);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-top: 12px;
+      font-size: 0.95rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    footer {
+      max-width: 820px;
+      margin: 0 auto 40px;
+      padding: 0 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px;
+      }
+      .hero {
+        padding: 36px 18px 36px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .hero {
+        background: #08495b;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      main {
+        margin-top: 16px;
+      }
+      .card {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="badge">Google Play Console</span>
+      <h1>Política de Privacidad de Brisa</h1>
+      <p>Navegador web rápido y privado para Android</p>
+    </div>
+  </header>
+
+  <main>
+    <article class="card">
+      <div class="meta">
+        <div>
+          <strong>Aplicación</strong>
+          Brisa
+        </div>
+        <div>
+          <strong>ID de paquete</strong>
+          <code>com.aistudio.brisabrowser.xqkrmt</code>
+        </div>
+        <div>
+          <strong>Última actualización</strong>
+          30 de diciembre de 2026
+        </div>
+        <div>
+          <strong>Responsable</strong>
+          [Tu nombre o empresa]
+        </div>
+      </div>
+
+      <section>
+        <h2>1. Resumen general</h2>
+        <p>
+          En <strong>Brisa</strong> respetamos tu privacidad. Esta Política de Privacidad describe cómo se gestiona la información al utilizar nuestra aplicación de navegación web para Android.
+        </p>
+        <div class="highlight">
+          <strong>Compromiso principal:</strong> el desarrollador de Brisa no recopila, vende, almacena ni transmite datos personales a servidores propios. La aplicación no requiere registro, no muestra anuncios propios y no incorpora SDKs de analítica o seguimiento de terceros.
+        </div>
+      </section>
+
+      <section>
+        <h2>2. Datos almacenados localmente en tu dispositivo</h2>
+        <p>Para ofrecer las funciones del navegador, Brisa guarda información exclusivamente de forma local en tu dispositivo:</p>
+        <ul>
+          <li><strong>Marcadores y accesos rápidos:</strong> títulos y direcciones URL guardadas por ti.</li>
+          <li><strong>Historial de navegación:</strong> páginas visitadas en pestañas normales.</li>
+          <li><strong>Preferencias de la aplicación:</strong> motor de búsqueda seleccionado (Google, DuckDuckGo o Bing) y configuración de JavaScript.</li>
+          <li><strong>Caché, cookies y datos temporales:</strong> administrados localmente por el componente Android <code>WebView</code> del sistema.</li>
+        </ul>
+        <p>
+          En el <strong>modo incógnito</strong>, Brisa no registra los sitios visitados en el historial local y limpia la caché, los datos de formulario y el historial temporal de la pestaña al cerrarla.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Sitios web de terceros y motores de búsqueda</h2>
+        <p>
+          Al ser un navegador web, cuando realizas una búsqueda o accedes a un sitio web, tu dispositivo se conecta directamente al motor de búsqueda elegido (<strong>Google</strong>, <strong>DuckDuckGo</strong> o <strong>Bing</strong>) o al servidor de terceros correspondiente.
+        </p>
+        <p>
+          Estos servicios externos pueden recopilar información (como tu dirección IP, cookies o términos de búsqueda) de acuerdo con sus propias políticas de privacidad, sobre las cuales Brisa no tiene control.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Permisos del dispositivo</h2>
+        <p>Brisa solicita únicamente los permisos mínimos necesarios para navegar:</p>
+        <ul>
+          <li><code>INTERNET</code>: permite cargar páginas web y realizar búsquedas.</li>
+          <li><code>ACCESS_NETWORK_STATE</code>: permite verificar el estado de la conectividad de red.</li>
+        </ul>
+        <p>
+          Las descargas iniciadas por el usuario se delegan al gestor de descargas del sistema Android (<code>DownloadManager</code>), sin requerir permisos amplios de acceso al almacenamiento. Brisa no solicita permisos de cámara, micrófono, ubicación ni contactos.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Seguridad</h2>
+        <ul>
+          <li>La barra de direcciones muestra indicadores visuales para distinguir conexiones seguras (<strong>HTTPS</strong>) de conexiones no cifradas (<strong>HTTP</strong>).</li>
+          <li>Cuando un sitio presenta un certificado SSL no confiable, Brisa muestra una advertencia de seguridad al usuario antes de continuar.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Control y eliminación de datos</h2>
+        <p>Tienes control total sobre los datos locales en cualquier momento:</p>
+        <ul>
+          <li>Puedes eliminar marcadores o entradas concretas del historial dentro de la app.</li>
+          <li>Puedes usar la opción <strong>Borrar caché e historial</strong> en el menú del navegador.</li>
+          <li>Puedes desinstalar Brisa para eliminar por completo todos los datos locales asociados.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. Privacidad de menores</h2>
+        <p>
+          Brisa no recopila intencionadamente datos personales de menores de 13 años. Dado que un navegador ofrece acceso abierto a Internet, se recomienda la supervisión de un adulto cuando sea utilizado por menores.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Cambios en esta política</h2>
+        <p>
+          Podemos actualizar esta Política de Privacidad para reflejar cambios en la aplicación o en los requisitos legales y de Google Play. La versión vigente estará siempre publicada en esta página con su fecha de actualización.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Contacto</h2>
+        <p>
+          Si tienes preguntas o solicitudes relacionadas con esta Política de Privacidad, puedes escribirnos a: <strong>[tu-correo@ejemplo.com]</strong>.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    © 2026 [Tu nombre o empresa] · Brisa
+  </footer>
+</body>
+</html>
